@@ -50,18 +50,58 @@ d)Should have atleast  one lowercase and atleast  one uppercase characterUse loo
 
 ***
 
-[Item Description](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/4.png)
+**Task 2**
 
-![Item Description](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/4.png)
+Write a Pythonfunction that accepts a sentence of words from user and display the following:
 
-[Order Screen](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/5.png)
+a)Middle word
 
-![Order Screen](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/5.png)
+b)Longest word in the sentence
 
-[Mobile Layout 1](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/1-Mobile.png)
+c)Reverse all the words in sentence 
 
-![Mobile Layout 1](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/1-Mobile.png)
+***
 
-[Mobile Layout 2](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/2-Mobile.png)
+[Task2_Words - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task2_Code.PNG)
 
-![Mobile Layout 2](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/2-Mobile.png)
+![Task2_Words - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task2_Code.PNG)
+
+[Task2_Words - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task2_Output.png)
+
+![Task2_Words - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task2_Output.png)
+
+***
+
+**Task 3**
+
+Given a list of n number, write a Python program to find triplets in the list which gives the sum of zero.
+
+***
+
+[Task3_triplets - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task3_Code.PNG)
+
+![Task3_triplets - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task3_Code.PNG)
+
+[Task3_triplets - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task3_Output.png)
+
+![Task3_triplets - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task3_Output.png)
+
+***
+
+**Task 4**
+
+Consider the following scenario. You have a list of students who are attending class “Python” and another list of students who are attending class “Web Application”.
+
+Find the list of students who are attending both the classes. Also find the list of students who are not common in both the classes. Print it.
+
+***
+
+[Task4_students_list - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task4_Code.PNG)
+
+![Task4_students_list - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task4_Code.PNG)
+
+[Task4_students_list - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task4_Output.png)
+
+![Task4_students_list - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task4_Output.png)
+
+***
