@@ -36,17 +36,19 @@ d)Should have atleast  one lowercase and atleast  one uppercase characterUse loo
 
 ***
 
-[Select Category](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/1.png)
+[Task1_Password - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task1_Code.PNG)
 
-![Select Category](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/1.png)
+![Task1_Password - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task1_Code.PNG)
 
-[Select Time Period](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/2.png)
+[Task1_Password - Output Valid](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task1_Output.png)
 
-![Select Time Period](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/2.png)
+![Task1_Password - Output Valid](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task1_Output.png)
 
-[Select Sub Category](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/3.png)
+[Task1_Password - Output Invalid](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task1_Output1.png)
 
-![Select Sub Category](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/3.png)
+![Task1_Password - Output Invalid](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task1_Output.png)
+
+***
 
 [Item Description](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/4.png)
 
