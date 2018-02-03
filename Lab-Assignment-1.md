@@ -10,9 +10,29 @@
 
 ***
 
-Created a device agnostic (responsive) shopping cart web application which can be accessed on any device - laptop, iPad and mobile devices. The app basically allows user to select category and time period based on which it dynamically populates sub categories of items. On selection of any sub category will display the item with an image and description.
+**Objective**
 
-User can place the order by clicking on the item image, which redirects user to order summary page. Item details like ship date, price, order # etc., are displaced on this page.
+The following assignment focus on to make one familiar with python basic topics.
+
+**Features**
+
+Uses Python basic concepts including loops, list and tuples to do the desired tasks
+
+**Configuration**
+
+JetBrains PyCharm and Python 3.6.4
+
+**Task 1**
+
+For any web application login, the user password needto be validated against database rules. For My UMKC web application following are the criteria for valid password:
+
+a)The password length should be in range 6-16 characters
+
+b)Should have atleast one number
+
+c)Should have atleast  one special character in [$@!*]
+
+d)Should have atleast  one lowercase and atleast  one uppercase characterUse loops to write a python program for the above scenario.
 
 ***
 
