@@ -1,4 +1,4 @@
-**CS5590_Python-MachineLearning - LAB ASSIGNMENT 1**
+**CS5590_Python-MachineLearning - LAB ASSIGNMENT 2**
 
 **Name: DEVENDER SARDA**
 
@@ -12,11 +12,13 @@
 
 **Objective**
 
-The following assignment focus on to make one familiar with python basic topics.
+The following assignment focus on to make one familiar with python advanced topics.
 
 **Features**
 
-Uses Python basic concepts including loops, list and tuples to do the desired tasks
+One should be able to use sets and dictionaries in any environment. One should be able to use classes to build any of the management system. This can be used as back end for any web application created in Python. 
+
+Also we will learn about numpy package and will see how this can be implemented.
 
 **Configuration**
 
@@ -24,84 +26,105 @@ JetBrains PyCharm and Python 3.6.4
 
 **Task 1**
 
-For any web application login, the user password needto be validated against database rules. For My UMKC web application following are the criteria for valid password:
+Consider a shop UMKC with dictionary of all book items with their prices. Write a program to find the books from the dictionary in the range given by user. 
 
-a)The password length should be in range 6-16 characters
+Sample Input: 
 
-b)Should have atleast one number
+{“python”:50,”web”:3   0,”c”:20,”java”:40} 
+For range 30 to 40 Sample 
 
-c)Should have atleast  one special character in [$@!*]
-
-d)Should have atleast  one lowercase and atleast  one uppercase characterUse loops to write a python program for the above scenario.
+Output: 
+You can purchase books (web, java)
 
 ***
 
-[Task1_Password - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task1_Code.PNG)
+[Task1 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task1.png)
 
-![Task1_Password - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task1_Code.PNG)
+![Task1 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task1.png)
 
-[Task1_Password - Output Valid](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task1_Output.png)
+[Task1 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task1.png)
 
-![Task1_Password - Output Valid](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task1_Output.png)
-
-[Task1_Password - Output Invalid](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task1_Output1.png)
-
-![Task1_Password - Output Invalid](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task1_Output.png)
+![Task1 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task1.png)
 
 ***
 
 **Task 2**
 
-Write a Pythonfunction that accepts a sentence of words from user and display the following:
+With any given number n,  In any mobile , there is contact list. Create a list of contacts and then prompt the user to do the following: 
 
-a)Middle word
+a)Display contact by name 
 
-b)Longest word in the sentence
+b)Display contact by number 
 
-c)Reverse all the words in sentence 
+c)Edit contact by name 
+
+d)Exit Based on the above scenario, write a single program to perform the above the operations.Each time an operation is performed on the list, the contact list should be displayed 
+
+Sample input:
+Contact_list=[{“name”:”Rashmi”,”number”:”8797989821”,”email”:”rr@gmail.com”},{ “name”:”Saria”,”number”:”9897989821”,”email”:”ss@gmail.com”}] Suppose user select to edit contact “Rashmi”Edit the number to 999999999 as given by user 
+
+Sample output: 
+
+Contact_list=[{“name”:”Rashmi”,”number   ”:”9999999999”,”email  ”:”rr@gmail.com”},{ “name”:”Saria”,”number   ”:”9897989821”,”email  ”:”ss@gmail.com
 
 ***
 
-[Task2_Words - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task2_Code.PNG)
+[Task2 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task2_code.png)
 
-![Task2_Words - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task2_Code.PNG)
+![Task2 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task2_code.png)
 
-[Task2_Words - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task2_Output.png)
+[Task2 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task2_output.png)
 
-![Task2_Words - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task2_Output.png)
+![Task2 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task2_output.png)
 
 ***
 
 **Task 3**
 
-Given a list of n number, write a Python program to find triplets in the list which gives the sum of zero.
+Write a python program to create any one of the following management systems. You can also pick one of your own. 
+
+a.Library Management System (should have classes for Person, Student, Librarian, Book etc.) 
+b.Airline Booking Reservation System (classes for Flight,Person,Employee,Passenger etc.) 
+c.Hotel Reservation System (classes for Room,Occupants,Employee etc.) 
+d.Student Enrollment System (classes for Student,System,Grades etc.) 
+e.Expense Tracker System (classes for Expense, Transaction Category etc.) 
+
+Prerequisites: Your code should have atleast five classes. Your code should have _init_ constructor in all the classes Your code should show inheritance atleast once Your code should have one super call Use of self is required Use at least one private data member in your code. Use multiple Inheritance atleast once Create instances of all classes and show the relationship between them. Your submission code should point out where all these things are present.
 
 ***
 
-[Task3_triplets - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task3_Code.PNG)
+[Task3_1 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task3_code_1.png)
 
-![Task3_triplets - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task3_Code.PNG)
+![Task3_1 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task3_code_1.png)
 
-[Task3_triplets - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task3_Output.png)
+[Task3_2 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task3_code_2.png)
 
-![Task3_triplets - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task3_Output.png)
+![Task3_2 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task3_code_2.png)
+
+[Task3 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task3_output.png)
+
+![Task3 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task3_output.png)
 
 ***
 
 **Task 4**
 
-Consider the following scenario. You have a list of students who are attending class “Python” and another list of students who are attending class “Web Application”.
+Using Numpy create random vector of size 15 having only Integers in the range 0 -20. 
 
-Find the list of students who are attending both the classes. Also find the list of students who are not common in both the classes. Print it.
+Write a program to find the most frequent item/value in the vector list.
+
+Sample input:[1,2,16,14,6,5,9,9,20,19,18] 
+
+Sample output: Most frequent item in the list is 9 
 
 ***
 
-[Task4_students_list - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task4_Code.PNG)
+[Task4 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task4.png)
 
-![Task4_students_list - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task4_Code.PNG)
+![Task4 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task4.png)
 
-[Task4_students_list - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task4_Output.png)
+[Task4 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task4.png)
 
-![Task4_students_list - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%201/Documentation/Task4_Output.png)
+![Task4 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task4.png)
 
 ***
