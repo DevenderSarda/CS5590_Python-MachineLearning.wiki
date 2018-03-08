@@ -30,6 +30,17 @@ b.You can also pick dataset of your own.
 
 ***
 
+a. Explanations: 
+
+Both of the analysis method used when dependent variable is a categorical variable.
+
+Discriminant Analysis can be applied to the situation when dependent variable had two or more category/groups and these categories/groups should be mutually exclusive.
+For example: We can predict people will vote for NDA or UPA on the basis of array of predictors like Age,Caste,Gender,Education etc. Essentially LDA is optimal (and often markedly more efficient) if the predictors are multivariate Gaussian.  
+
+In logistic regression analysis, dependent variable should be dichotomous and its probability or odds will be modeled based on the combination of predictors. It makes weaker assumptions about the predictors and is in this sense semi-parametric. It also performs better when class probabilities are skewed.
+
+***
+
 [Task1 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task1.png)
 
 ![Task1 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task1.png)
@@ -42,22 +53,21 @@ b.You can also pick dataset of your own.
 
 **Task 2**
 
-With any given number n,  In any mobile , there is contact list. Create a list of contacts and then prompt the user to do the following: 
+Implement Support Vector Machineclassification, 
 
-a)Display contact by name 
+1)Choose one of the dataset using the datasets features in the scikit-learn
 
-b)Display contact by number 
+2)Load the dataset
 
-c)Edit contact by name 
+3)According to your dataset, split the data to 20% testing data, 80% training data(you can also use any other number)
 
-d)Exit Based on the above scenario, write a single program to perform the above the operations.Each time an operation is performed on the list, the contact list should be displayed 
+4)Apply SVC with Linear kernel
 
-Sample input:
-Contact_list=[{“name”:”Rashmi”,”number”:”8797989821”,”email”:”rr@gmail.com”},{ “name”:”Saria”,”number”:”9897989821”,”email”:”ss@gmail.com”}] Suppose user select to edit contact “Rashmi”Edit the number to 999999999 as given by user 
+5)Apply SVC with RBF kernel
 
-Sample output: 
+6)Report the accuracy of the model on both models separately and report their differences if there is
 
-Contact_list=[{“name”:”Rashmi”,”number   ”:”9999999999”,”email  ”:”rr@gmail.com”},{ “name”:”Saria”,”number   ”:”9897989821”,”email  ”:”ss@gmail.com
+7)Report your view how can you increase the accuracy and which kernel is the best for your dataset and why
 
 ***
 
@@ -73,15 +83,7 @@ Contact_list=[{“name”:”Rashmi”,”number   ”:”9999999999”,”email
 
 **Task 3**
 
-Write a python program to create any one of the following management systems. You can also pick one of your own. 
-
-a.Library Management System (should have classes for Person, Student, Librarian, Book etc.) 
-b.Airline Booking Reservation System (classes for Flight,Person,Employee,Passenger etc.) 
-c.Hotel Reservation System (classes for Room,Occupants,Employee etc.) 
-d.Student Enrollment System (classes for Student,System,Grades etc.) 
-e.Expense Tracker System (classes for Expense, Transaction Category etc.) 
-
-Prerequisites: Your code should have atleast five classes. Your code should have _init_ constructor in all the classes Your code should show inheritance atleast once Your code should have one super call Use of self is required Use at least one private data member in your code. Use multiple Inheritance atleast once Create instances of all classes and show the relationship between them. Your submission code should point out where all these things are present.
+Write a program  Take an Inputfile. Use the simple approach below to summarize a text file:-Read the file-Using Lemmatization, apply lemmatization on the words-Apply the bigram on the text-Calculate the word frequency (bi-gram frequency) of the words(bi-grams)-Choose top fivebi-gramsthat has been repeated most-Go through the original text that you had in the file-Find all the sentences with those most repeated bi-grams-Extract those sentences and concatenate
 
 ***
 
@@ -106,13 +108,7 @@ Prerequisites: Your code should have atleast five classes. Your code should have
 
 **Task 4**
 
-Using Numpy create random vector of size 15 having only Integers in the range 0 -20. 
-
-Write a program to find the most frequent item/value in the vector list.
-
-Sample input:[1,2,16,14,6,5,9,9,20,19,18] 
-
-Sample output: Most frequent item in the list is 9 
+Report your views on the k nearest neighbor algorithm when we change the K how it will affect the accuracy. Provide a good justification about the changes of the accuracy when we change the amount of K.For example: compare the accuracy when K=1 and K is a big number like 50, why the accuracy will change
 
 ***
 
