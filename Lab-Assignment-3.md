@@ -23,21 +23,20 @@ JetBrains PyCharm and Python 3.6.4
 Pick any dataset from the dataset sheet in class sheet and make one prediction model using your imagination with Linear Discriminant Analysis*.
 
 Some examples are:
+
 a.In the report provide convincible explanations about the difference of logisticregression and Linear Discriminant Analysis.
 
 b.You can also pick dataset of your own.
 
-
-
 ***
 
-[Task1 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task1.png)
+[Task1 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task1.png)
 
-![Task1 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task1.png)
+![Task1 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task1.png)
 
-[Task1 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task1.png)
+[Task1 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task1_Output.png)
 
-![Task1 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task1.png)
+![Task1 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task1_Output.png)
 
 ***
 
@@ -62,13 +61,13 @@ Contact_list=[{“name”:”Rashmi”,”number   ”:”9999999999”,”email
 
 ***
 
-[Task2 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task2_code.png)
+[Task2 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task2.png)
 
-![Task2 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task2_code.png)
+![Task2 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task2.png)
 
-[Task2 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task2_output.png)
+[Task2 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task2_Output.png)
 
-![Task2 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task2_output.png)
+![Task2 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task2_Output.png)
 
 ***
 
@@ -86,17 +85,22 @@ Prerequisites: Your code should have atleast five classes. Your code should have
 
 ***
 
-[Task3_1 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task3_code_1.png)
+[Task3_1 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task3_1.png)
 
-![Task3_1 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task3_code_1.png)
+![Task3_1 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task3_1.png)
 
-[Task3_2 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task3_code_2.png)
+[Task3_2 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task3_2.png)
 
-![Task3_2 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task3_code_2.png)
+![Task3_2 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task3_2.png)
 
-[Task3 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task3_output.png)
+[Task3 - Output-1](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task3_Output.png)
 
-![Task3 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task3_output.png)
+![Task3 - Output-1](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task3_Output.png)
+
+[Task3 - Output-2](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task3_Output_1.png)
+
+![Task3 - Output-2](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task3_Output_1.png)
+
 
 ***
 
@@ -112,12 +116,12 @@ Sample output: Most frequent item in the list is 9
 
 ***
 
-[Task4 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task4.png)
+[Task4 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task4.png)
 
-![Task4 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task4.png)
+![Task4 - Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task4.png)
 
-[Task4 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task4.png)
+[Task4 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task4_Output.png)
 
-![Task4 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%202/Documentation/task4.png)
+![Task4 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Lab%203/Documentation/Task4_Output.png)
 
 ***
