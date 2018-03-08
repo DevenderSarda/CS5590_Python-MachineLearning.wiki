@@ -12,13 +12,7 @@
 
 **Objective**
 
-The following assignment focus on to make one familiar with python advanced topics.
-
-**Features**
-
-One should be able to use sets and dictionaries in any environment. One should be able to use classes to build any of the management system. This can be used as back end for any web application created in Python. 
-
-Also we will learn about numpy package and will see how this can be implemented.
+The following assignment focus on to make one familiar with python machine learning.
 
 **Configuration**
 
@@ -26,15 +20,14 @@ JetBrains PyCharm and Python 3.6.4
 
 **Task 1**
 
-Consider a shop UMKC with dictionary of all book items with their prices. Write a program to find the books from the dictionary in the range given by user. 
+Pick any dataset from the dataset sheet in class sheet and make one prediction model using your imagination with Linear Discriminant Analysis*.
 
-Sample Input: 
+Some examples are:
+a.In the report provide convincible explanations about the difference of logisticregression and Linear Discriminant Analysis.
 
-{“python”:50,”web”:3   0,”c”:20,”java”:40} 
-For range 30 to 40 Sample 
+b.You can also pick dataset of your own.
 
-Output: 
-You can purchase books (web, java)
+
 
 ***
 
