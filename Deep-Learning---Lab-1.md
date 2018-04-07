@@ -33,6 +33,17 @@ a. Explanation:
 Cost or loss represents how far is our model from the desired output. This is determined by cross entropy function. We will try to minimize this cross entropy for better results using gradient descent optimizer. By going through 25 training epochs the data has been trained. And model will be tested, and accuracy is predicted.
 
 ***
+[Task 1 Code Snippet 1](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Deep%20Learning%20-%20Lab%201/Documentation/Code_Snippet_1.png)
+
+![Task 1 Code Snippet 1](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Deep%20Learning%20-%20Lab%201/Documentation/Code_Snippet_1.png)
+
+[Task 1 Code Snippet 2](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Deep%20Learning%20-%20Lab%201/Documentation/Code_Snippet_2.png)
+
+![Task 1 Code Snippet 2](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Deep%20Learning%20-%20Lab%201/Documentation/Code_Snippet_2.png)
+
+[Task 1 Code Snippet 3](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Deep%20Learning%20-%20Lab%201/Documentation/Code_Snippet_3.png)
+
+![Task 1 Code Snippet 3](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Deep%20Learning%20-%20Lab%201/Documentation/Code_Snippet_3.png)
 
 [Task1](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Deep%20Learning%20-%20Lab%201/Documentation/op1.PNG)
 
