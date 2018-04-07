@@ -53,8 +53,4 @@ Cost or loss represents how far is our model from the desired output. This is de
 
 ![Task1 - Output](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Deep%20Learning%20-%20Lab%201/Documentation/output1.PNG)
 
-[Code](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Deep%20Learning%20-%20Lab%201/Documentation/code.PNG)
-
-![Code](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/Deep%20Learning%20-%20Lab%201/Documentation/code.PNG)
-
 ***
