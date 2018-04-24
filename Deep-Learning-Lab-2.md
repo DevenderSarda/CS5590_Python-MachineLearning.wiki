@@ -1,4 +1,15 @@
-## Deep Learning - Lab2
+**CS5590_Python-MachineLearning - DEEP LEARNING LAB 1**
+
+**Name: DEVENDER SARDA**
+
+**SSO ID: dspc8**
+
+**UMKC Student ID: 16243492**
+
+**Class ID: 45**
+
+***
+
 ## Introduction
 ### The task given for this lab assignment is to implement text classification with CNN model with new data set (minimum 5 classes) which is not used in class.
 ## Approaches/Methods
