@@ -17,7 +17,7 @@
 # Different types of convolutional networks
 ## Convolution Layers
 ### Convolution can be considered as a sliding window function applied to the input matrix which represents an image or a sentence.
-[[https://github.com/DevenderSarda/CS5590_Python-MachineLearning/tree/master/Deep%20Learning%20-%20Lab%202/documentation/1.PNG]]
+(https://github.com/DevenderSarda/CS5590_Python-MachineLearning/tree/master/Deep%20Learning%20-%20Lab%202/documentation/1.PNG)
 ## Pooling Layers
 ###  They are generally used for dimensionality reduction of the matrix and are applied after convolution layer.
 [[https://github.com/DevenderSarda/CS5590_Python-MachineLearning/tree/master/Deep%20Learning%20-%20Lab%202/documentation/2.png]]
