@@ -1,33 +1,31 @@
-Deep Learning-Lab3
-The main objective of the task is to perform the text classification on the same dataset by using three different models i.e., CNN, RNN and LSTM.
-By comparing all the accuracies we should decide which model is the best fit for a given particular dataset.
-WORKFLOW
-The workflow of the task is as follows.
-Importing the classes and the functions.
-Criminal dataset will be loaded and is split into train and test sets.
-Embedding layer is used as an input to the model.
-The model will be trained for 3 epochs as it leads to overfitting if we apply for more.
-AdamOptimizer is used for this model.
-DATASET
-This data set contains incidents derived from KC Crime Incident Reporting system. The data ranges from 1/1/2003 to 5/13/2015.
-PARAMETERS
-Date on which incident was happened
-Category of the crime incident
-Description of the incident
-Address where the incident has happened
-How the incident has been resolved
-By this, we estimate the accuracy of the model which is used to evaluate the performance of each model.
-Based on the accuracy of the model, we can say which is the best model for the text classification.
-Output Screenshots
-CNN Model
+## Deep Learning - Lab2
+## Introduction
+### The task given for this lab assignment is to implement text classification with CNN model with new data set (minimum 5 classes) which is not used in class.
+## Approaches/Methods
+### In Convolutional Neural Networks there are three layers which are input, output and hidden layers. Hidden layers are present between input and output layers.
+# Different types of convolutional networks
+## Convolution Layers
+### Convolution can be considered as a sliding window function applied to the input matrix which represents an image or a sentence.
+[[https://github.com/sudheesha93/Deep-Learning/blob/master/lab2/documentation/1.PNG]]
+## Pooling Layers
+###  They are generally used for dimensionality reduction of the matrix and are applied after convolution layer.
+[[https://github.com/sudheesha93/Deep-Learning/blob/master/lab2/documentation/2.png]]
+## Fully connected Layers: 
+### They are used to connect each region of the input to a neuron in the output. 
+[[https://github.com/sudheesha93/Deep-Learning/blob/master/lab2/documentation/3.PNG]]
+## CODE SCREENSHOTS
+[[https://github.com/sudheesha93/Deep-Learning/blob/master/lab2/documentation/Screen%20Shot1.png]]
+[[https://github.com/sudheesha93/Deep-Learning/blob/master/lab2/documentation/Screen%20Shot2.png]]
+[[https://github.com/sudheesha93/Deep-Learning/blob/master/lab2/documentation/Screen%20Shot3.png]]
+[[https://github.com/sudheesha93/Deep-Learning/blob/master/lab2/documentation/Screen%20Shot4.png]]
+## OUTPUT SCREENSHOTS
+[[https://github.com/sudheesha93/Deep-Learning/blob/master/lab2/documentation/Result1.png]]
+[[https://github.com/sudheesha93/Deep-Learning/blob/master/lab2/documentation/Result2.png]]
+## Tensor Board
+[[https://github.com/sudheesha93/Deep-Learning/blob/master/lab2/documentation/9.PNG]]
+[[https://github.com/sudheesha93/Deep-Learning/blob/master/lab2/documentation/10.PNG]]
+[[https://github.com/sudheesha93/Deep-Learning/blob/master/lab2/documentation/11.PNG]]
 
 
-RNN Model
 
 
-LSTM Model
-
-
-CONCLUSION
-By looking at the accuracies of the three models we can determine that CNN model performs better than other two.
-LSTM model stands at the second position which is somewhat closer to the CNN Model.
