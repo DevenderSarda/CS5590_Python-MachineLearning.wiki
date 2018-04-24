@@ -1,4 +1,4 @@
-**CS5590_Python-MachineLearning - DEEP LEARNING LAB 1**
+**CS5590_Python-MachineLearning - DEEP LEARNING LAB 2**
 
 **Name: DEVENDER SARDA**
 
