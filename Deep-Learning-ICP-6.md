@@ -1,3 +1,15 @@
+**CS5590_Python-MachineLearning - DEEP LEARNING ICP 6**
+
+**Name: DEVENDER SARDA**
+
+**SSO ID: dspc8**
+
+**UMKC Student ID: 16243492**
+
+**Class ID: 45**
+
+***
+
 Simple and Stacked AE
 
 Stacked:
