@@ -25,3 +25,18 @@ Simple:
 1. Learning rate directly Propostional to Loss
 2. AdamOptimizer more loss, AdagradOptimizer less loss
 2. More steps less loss
+
+**Stacked Output Screenshots**
+
+[Stacked AE Output 1](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP6/Stacked_1.png)
+
+![Stacked AE Output 1](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP6/Stacked_1.png)
+
+[Stacked AE Output 2](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP6/Stacked_2.png)
+
+![Stacked AE Output 2](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP6/Stacked_2.png)
+
+[Stacked AE Output 3](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP6/Stacked_3.png)
+
+![Stacked AE Output 3](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP6/Stacked_3.png)
+
