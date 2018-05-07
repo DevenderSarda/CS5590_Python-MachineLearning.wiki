@@ -40,3 +40,14 @@ Simple:
 
 ![Stacked AE Output 3](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP6/Stacked_3.png)
 
+**Simple Output Screenshots**
+
+[Simple AE Output 1](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP6/Simple_1.png)
+
+![Simple AE Output 1](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP6/Simple_1.png)
+
+[Simple AE Output 2](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP6/Simple_2.png)
+
+![Simple AE Output 2](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP6/Simple_2.png)
+
+
