@@ -12,6 +12,8 @@
 
 Simple and Stacked AE
 
+Summary of what i learnt by changing different parameters in both Stacked and Simple AE.
+
 Stacked:
 
 1. Learning rate directly Propostional to Loss
