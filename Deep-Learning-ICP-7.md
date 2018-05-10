@@ -18,20 +18,12 @@
 
 ![Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP7/Documentation/2.jpeg)
 
-![Stacked AE Output 2](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP6/Stacked_2.png)
+!(https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP7/Documentation/1.jpeg)
 
-[Stacked AE Output 3](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP6/Stacked_3.png)
+!(https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP7/Documentation/3.jpeg)
 
-![Stacked AE Output 3](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP6/Stacked_3.png)
+!(https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP7/Documentation/final%20(1).JPG)
 
-**Simple Output Screenshots**
-
-[Simple AE Output 1](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP6/Simple_1.png)
-
-![Simple AE Output 1](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP6/Simple_1.png)
-
-[Simple AE Output 2](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP6/Simple_2.png)
-
-![Simple AE Output 2](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP6/Simple_2.png)
+!(https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP7/Documentation/game%20(1).JPG)
 
 
