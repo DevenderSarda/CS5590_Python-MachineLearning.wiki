@@ -18,12 +18,12 @@
 
 ![Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP7/Documentation/2.jpeg)
 
-!(https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP7/Documentation/1.jpeg)
+![](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP7/Documentation/1.jpeg)
 
-!(https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP7/Documentation/3.jpeg)
+![](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP7/Documentation/3.jpeg)
 
-!(https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP7/Documentation/final%20(1).JPG)
+![](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP7/Documentation/final%20(1).JPG)
 
-!(https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP7/Documentation/game%20(1).JPG)
+![](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP7/Documentation/game%20(1).JPG)
 
 
