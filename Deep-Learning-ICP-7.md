@@ -16,7 +16,7 @@
 
 **Screenshots**
 
-(https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP7/Documentation/2.jpeg)
+[Code Snippet](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP7/Documentation/2.jpeg)
 
 [Stacked AE Output 2](https://github.com/DevenderSarda/CS5590_Python-MachineLearning/blob/master/ICP6/Stacked_2.png)
 
